@@ -66,3 +66,7 @@ The db (~50MB) isn't in the repo, it gets built the first time you run anything 
 - sqlite only, single machine. A real warehouse (Snowflake, BigQuery) has a totally different planner and cost, so you'd retrain on its query history, but the approach is the same.
 - 30 templates is not a lot of variety, which is part of why new shapes are hard.
 - timings are from one machine, so absolute ms won't match yours, though the ranking should.
+
+## paper
+
+wrote up the method and results as a short paper: [docs/paper.pdf](docs/paper.pdf)
