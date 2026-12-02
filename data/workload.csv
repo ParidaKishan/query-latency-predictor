@@ -1,0 +1,1023 @@
+template,sql,ms,timed_out
+pk_lookup,SELECT * FROM orders WHERE id = 124762,0.0058,0
+pk_lookup,SELECT * FROM orders WHERE id = 285333,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 68380,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 193964,0.0039,0
+pk_lookup,SELECT * FROM orders WHERE id = 248541,0.0039,0
+pk_lookup,SELECT * FROM orders WHERE id = 34356,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 6904,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 246013,0.0039,0
+pk_lookup,SELECT * FROM orders WHERE id = 135977,0.0039,0
+pk_lookup,SELECT * FROM orders WHERE id = 288770,0.0039,0
+pk_lookup,SELECT * FROM orders WHERE id = 122857,0.005,0
+pk_lookup,SELECT * FROM orders WHERE id = 100530,0.0043,0
+pk_lookup,SELECT * FROM orders WHERE id = 246554,0.0042,0
+pk_lookup,SELECT * FROM orders WHERE id = 283627,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 288166,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 249747,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 208213,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 78967,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 121594,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 79494,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 274298,0.0042,0
+pk_lookup,SELECT * FROM orders WHERE id = 204440,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 7942,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 33571,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 83572,0.0039,0
+pk_lookup,SELECT * FROM orders WHERE id = 22434,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 157952,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 16260,0.0052,0
+pk_lookup,SELECT * FROM orders WHERE id = 141260,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 247857,0.0039,0
+pk_lookup,SELECT * FROM orders WHERE id = 203219,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 223837,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 207075,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 233110,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 70333,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 191638,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 51095,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 18815,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 71287,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 259462,0.0044,0
+pk_lookup,SELECT * FROM orders WHERE id = 113764,0.005,0
+pk_lookup,SELECT * FROM orders WHERE id = 135257,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 228675,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 157825,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 220804,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 265942,0.0042,0
+pk_lookup,SELECT * FROM orders WHERE id = 202306,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 183979,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 280024,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 213688,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 121838,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 176562,0.0112,0
+pk_lookup,SELECT * FROM orders WHERE id = 15027,0.0044,0
+pk_lookup,SELECT * FROM orders WHERE id = 146636,0.0055,0
+pk_lookup,SELECT * FROM orders WHERE id = 85512,0.0041,0
+pk_lookup,SELECT * FROM orders WHERE id = 171123,0.0067,0
+pk_lookup,SELECT * FROM orders WHERE id = 284042,0.0043,0
+pk_lookup,SELECT * FROM orders WHERE id = 299870,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 298377,0.004,0
+pk_lookup,SELECT * FROM orders WHERE id = 54566,0.004,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 6919,0.0166,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 18794,0.0173,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 8752,0.0172,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 9338,0.0187,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 4078,0.0122,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 2080,0.0175,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 15795,0.0146,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 15844,0.0151,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 2901,0.0198,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 11275,0.0153,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 2183,0.0181,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 13451,0.0201,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 4941,0.0151,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 660,0.0121,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 9631,0.0135,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 13997,0.0176,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 13606,0.0213,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 3897,0.018,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 1449,0.0133,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 19825,0.0176,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 1473,0.0205,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 12380,0.0156,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 19215,0.058,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 10845,0.0131,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 18051,0.0136,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 9145,0.0086,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 16562,0.0147,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 7732,0.015,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 1181,0.0134,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 10148,0.0122,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 238,0.0194,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 2523,0.0146,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 3543,0.0149,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 19654,0.019,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 17550,0.0111,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 1029,0.0173,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 6468,0.0132,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 13368,0.02,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 9556,0.0198,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 8631,0.0158,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 5119,0.0183,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 1391,0.0181,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 11136,0.0133,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 10284,0.0198,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 11803,0.019,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 4533,0.0133,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 12346,0.0124,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 15087,0.016,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 17042,0.0231,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 12655,0.019,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 19519,0.0126,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 18326,0.0143,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 3362,0.016,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 16615,0.0337,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 8890,0.0142,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 14130,0.0135,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 7787,0.0112,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 9867,0.0158,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 14335,0.0155,0
+customer_orders,SELECT * FROM orders WHERE customer_id = 8462,0.0143,0
+status_filter,SELECT COUNT(*) FROM orders WHERE status = 'cancelled',12.974,0
+status_filter,SELECT COUNT(*) FROM orders WHERE status = 'delivered',14.1118,0
+status_filter,SELECT COUNT(*) FROM orders WHERE status = 'placed',13.7663,0
+status_filter,SELECT COUNT(*) FROM orders WHERE status = 'returned',13.8845,0
+status_filter,SELECT COUNT(*) FROM orders WHERE status = 'shipped',12.6061,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-06-06' AND '2024-02-12' LIMIT 50",12.6427,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-10-10' AND '2024-05-07'",10.6151,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-03-18' AND '2022-12-24'",33.8158,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-01-12' AND '2025-10-21'",81.6154,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-10-14' AND '2022-06-21' LIMIT 50",13.4098,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-07-23' AND '2025-08-01'",37.5711,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-12-19' AND '2022-07-08'",12.2373,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-06-12' AND '2024-02-15'",61.9034,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-11-04' AND '2024-10-18' LIMIT 10",10.096,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-08-05' AND '2023-07-02'",35.5523,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-11-13' AND '2023-01-11'",17.173,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-11-16' AND '2024-10-10'",60.3272,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-02-18' AND '2022-09-02'",13.8153,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-02-08' AND '2023-11-08' LIMIT 50",0.0297,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-05-12' AND '2025-06-18'",14.1486,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-09-08' AND '2025-12-06' LIMIT 50",0.0369,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-03-21' AND '2025-03-06'",11.7186,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-12-17' AND '2025-10-24'",10.0607,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-04-05' AND '2024-04-28' LIMIT 100",0.3157,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-11-23' AND '2025-10-28' LIMIT 100",0.0432,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-04-10' AND '2022-05-16'",13.7787,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-10-12' AND '2023-06-16'",13.9988,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-12-20' AND '2023-08-19' LIMIT 100",10.07,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-08-24' AND '2022-07-26'",12.773,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-04-08' AND '2022-04-28'",11.7771,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-05-05' AND '2023-10-23'",25.4852,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-03-28' AND '2022-06-06'",13.9256,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-02-03' AND '2024-05-02'",68.8451,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-01-01' AND '2024-06-14'",27.362,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-04-21' AND '2025-07-05'",96.6022,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-05-03' AND '2025-02-15'",83.1688,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-09-23' AND '2024-11-25'",66.9974,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-11-22' AND '2024-02-25' LIMIT 50",12.7387,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-11-16' AND '2024-01-23' LIMIT 50",0.1048,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-11-21' AND '2023-03-12'",17.4656,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-02-18' AND '2023-06-21' LIMIT 100",0.0399,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-09-10' AND '2023-08-16'",13.9602,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-02-23' AND '2023-09-18' LIMIT 100",0.04,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-06-04' AND '2024-05-13'",11.3722,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-08-17' AND '2024-04-23'",57.4593,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-07-15' AND '2022-06-16'",13.8224,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-10-04' AND '2022-10-25'",12.8247,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-12-07' AND '2025-11-24' LIMIT 50",0.0209,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-10-20' AND '2023-07-26' LIMIT 10",14.1584,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-10-06' AND '2023-05-12'",14.0587,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-07-27' AND '2025-06-18'",11.0144,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-09-22' AND '2024-11-16' LIMIT 10",10.9758,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-12-21' AND '2022-02-25'",14.2396,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-03-17' AND '2025-04-07'",13.2819,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-09-21' AND '2025-02-19' LIMIT 50",0.0187,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-03-15' AND '2022-10-02'",13.7934,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-09-03' AND '2025-09-01'",62.6598,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-06-23' AND '2023-02-28'",13.6514,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2022-12-11' AND '2023-02-28'",18.9275,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-08-11' AND '2022-01-14'",14.0184,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-07-16' AND '2025-12-03'",70.775,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-11-16' AND '2024-01-15' LIMIT 50",0.0728,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2025-08-06' AND '2025-01-24'",11.0765,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2024-08-17' AND '2024-10-13'",17.5422,0
+date_range,"SELECT id, total FROM orders WHERE order_date BETWEEN '2023-05-26' AND '2024-03-28' LIMIT 50",0.0285,0
+email_like,SELECT * FROM customers WHERE email LIKE '%200@%',0.9083,0
+email_like,SELECT * FROM customers WHERE email LIKE '%163@%',1.0216,0
+email_like,SELECT * FROM customers WHERE email LIKE '%215@%',0.9431,0
+email_like,SELECT * FROM customers WHERE email LIKE '%23@%',1.0792,0
+email_like,SELECT * FROM customers WHERE email LIKE '%175@%',0.9787,0
+email_like,SELECT * FROM customers WHERE email LIKE '%599@%',0.936,0
+email_like,SELECT * FROM customers WHERE email LIKE '%414@%',0.9313,0
+email_like,SELECT * FROM customers WHERE email LIKE '%516@%',0.9138,0
+email_like,SELECT * FROM customers WHERE email LIKE '%173@%',0.9882,0
+email_like,SELECT * FROM customers WHERE email LIKE '%652@%',0.9264,0
+email_like,SELECT * FROM customers WHERE email LIKE '%29@%',1.0839,0
+email_like,SELECT * FROM customers WHERE email LIKE '%143@%',1.0038,0
+email_like,SELECT * FROM customers WHERE email LIKE '%113@%',0.9766,0
+email_like,SELECT * FROM customers WHERE email LIKE '%624@%',0.9409,0
+email_like,SELECT * FROM customers WHERE email LIKE '%454@%',0.9168,0
+email_like,SELECT * FROM customers WHERE email LIKE '%503@%',0.9319,0
+email_like,SELECT * FROM customers WHERE email LIKE '%190@%',0.9742,0
+email_like,SELECT * FROM customers WHERE email LIKE '%62@%',1.0681,0
+email_like,SELECT * FROM customers WHERE email LIKE '%862@%',0.9312,0
+email_like,SELECT * FROM customers WHERE email LIKE '%413@%',0.9219,0
+email_like,SELECT * FROM customers WHERE email LIKE '%459@%',0.9243,0
+email_like,SELECT * FROM customers WHERE email LIKE '%326@%',0.9119,0
+email_like,SELECT * FROM customers WHERE email LIKE '%418@%',0.9279,0
+email_like,SELECT * FROM customers WHERE email LIKE '%34@%',1.0527,0
+email_like,SELECT * FROM customers WHERE email LIKE '%721@%',0.9281,0
+email_like,SELECT * FROM customers WHERE email LIKE '%732@%',0.9243,0
+email_like,SELECT * FROM customers WHERE email LIKE '%53@%',1.0857,0
+email_like,SELECT * FROM customers WHERE email LIKE '%245@%',0.9244,0
+email_like,SELECT * FROM customers WHERE email LIKE '%41@%',1.0364,0
+email_like,SELECT * FROM customers WHERE email LIKE '%407@%',0.9173,0
+email_like,SELECT * FROM customers WHERE email LIKE '%506@%',0.9224,0
+email_like,SELECT * FROM customers WHERE email LIKE '%28@%',1.076,0
+email_like,SELECT * FROM customers WHERE email LIKE '%931@%',0.9244,0
+email_like,SELECT * FROM customers WHERE email LIKE '%989@%',0.9217,0
+email_like,SELECT * FROM customers WHERE email LIKE '%905@%',0.9194,0
+email_like,SELECT * FROM customers WHERE email LIKE '%225@%',0.9251,0
+email_like,SELECT * FROM customers WHERE email LIKE '%248@%',0.9236,0
+email_like,SELECT * FROM customers WHERE email LIKE '%97@%',1.0328,0
+email_like,SELECT * FROM customers WHERE email LIKE '%399@%',1.0213,0
+email_like,SELECT * FROM customers WHERE email LIKE '%486@%',0.9262,0
+email_like,SELECT * FROM customers WHERE email LIKE '%196@%',0.9859,0
+email_like,SELECT * FROM customers WHERE email LIKE '%169@%',1.007,0
+email_like,SELECT * FROM customers WHERE email LIKE '%341@%',0.9245,0
+email_like,SELECT * FROM customers WHERE email LIKE '%638@%',1.2043,0
+email_like,SELECT * FROM customers WHERE email LIKE '%119@%',1.0259,0
+email_like,SELECT * FROM customers WHERE email LIKE '%355@%',0.953,0
+email_like,SELECT * FROM customers WHERE email LIKE '%935@%',0.9525,0
+email_like,SELECT * FROM customers WHERE email LIKE '%127@%',1.0137,0
+email_like,SELECT * FROM customers WHERE email LIKE '%609@%',0.9242,0
+email_like,SELECT * FROM customers WHERE email LIKE '%54@%',1.0641,0
+email_like,SELECT * FROM customers WHERE email LIKE '%827@%',0.9275,0
+email_like,SELECT * FROM customers WHERE email LIKE '%746@%',0.9463,0
+email_like,SELECT * FROM customers WHERE email LIKE '%298@%',0.9252,0
+email_like,SELECT * FROM customers WHERE email LIKE '%282@%',0.9424,0
+email_like,SELECT * FROM customers WHERE email LIKE '%807@%',0.9165,0
+email_like,SELECT * FROM customers WHERE email LIKE '%965@%',0.942,0
+email_like,SELECT * FROM customers WHERE email LIKE '%477@%',0.9192,0
+email_like,SELECT * FROM customers WHERE email LIKE '%809@%',0.9346,0
+email_like,SELECT * FROM customers WHERE email LIKE '%956@%',0.9235,0
+email_like,SELECT * FROM customers WHERE email LIKE '%985@%',0.9068,0
+city_customers,SELECT COUNT(*) FROM customers WHERE city = 'Denver',0.7789,0
+city_customers,SELECT COUNT(*) FROM customers WHERE city = 'Atlanta',0.6259,0
+city_customers,SELECT COUNT(*) FROM customers WHERE city = 'Seattle',0.5929,0
+city_customers,SELECT COUNT(*) FROM customers WHERE city = 'Boston',0.7258,0
+city_customers,SELECT COUNT(*) FROM customers WHERE city = 'Miami',0.7191,0
+city_customers,SELECT COUNT(*) FROM customers WHERE city = 'Chicago',0.8059,0
+city_customers,SELECT COUNT(*) FROM customers WHERE city = 'Phoenix',0.6463,0
+city_customers,SELECT COUNT(*) FROM customers WHERE city = 'Austin',0.6821,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 14544",0.0312,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 2542",0.0267,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 6738",0.017,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 5021",0.0295,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 15969",0.0711,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 9318",0.0299,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 12289",0.0487,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 12209",0.0382,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 5287",0.0189,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 14133",0.0384,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 10222",0.0375,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 15177",0.0975,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 15536",0.0256,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 17235",0.0263,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 17763",0.0309,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 7295",0.0269,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 11788",0.0266,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 9451",0.0418,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 9346",0.0275,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 964",0.0313,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 12239",0.0401,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 11774",0.0249,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 9746",0.0238,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 7950",0.0321,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 17026",0.0252,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 330",0.0226,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 469",0.0302,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 4309",0.0357,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 17396",0.0259,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 4887",0.0484,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 17559",0.0272,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 684",0.0213,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 5431",0.0419,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 1647",0.0223,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 64",0.0335,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 6683",0.0444,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 15262",0.0598,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 11630",0.0262,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 11889",0.0344,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 18109",0.0143,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 1151",0.0273,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 16063",0.028,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 6064",0.0217,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 7824",0.0267,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 433",0.0233,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 9071",0.0237,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 14168",0.0164,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 11085",0.0257,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 1680",0.0319,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 19776",0.0211,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 17892",0.024,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 3075",0.029,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 14747",0.0182,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 10212",0.0381,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 8577",0.0468,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 8102",0.0235,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 16339",0.0345,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 13705",0.0277,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 8532",0.0212,0
+order_with_items,"SELECT o.id, i.product_id, i.qty FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.customer_id = 11126",0.0345,0
+revenue_by_category,"SELECT p.category, SUM(i.qty * i.unit_price) AS rev FROM order_items i JOIN products p ON p.id = i.product_id GROUP BY p.category",431.2819,0
+category_items,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.category = 'electronics',56.1799,0
+category_items,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.category = 'beauty',56.3977,0
+category_items,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.category = 'toys',51.8674,0
+category_items,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.category = 'books',56.2568,0
+category_items,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.category = 'sports',53.4416,0
+category_items,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.category = 'garden',57.4385,0
+category_items,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.category = 'grocery',55.6313,0
+category_items,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.category = 'home',55.2518,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1210,960.434,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1230,571.6169,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 448,592.7546,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 662,576.9181,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 935,576.0698,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1038,572.4978,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1155,585.5359,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 765,567.2719,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1305,602.9728,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 652,578.2509,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1211,574.0826,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 735,558.9595,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1439,554.0303,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1231,556.5434,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1579,556.5173,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1481,563.0066,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1918,560.2016,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 705,560.8767,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1766,563.8322,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1415,564.2907,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1711,554.8052,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 700,560.1635,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 588,560.7205,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 2000,559.5179,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 610,564.4271,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 553,561.0918,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 374,558.3018,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 253,560.5775,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1234,576.9074,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1026,579.7138,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 454,584.215,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1500,590.2759,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 699,578.6797,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1493,573.4974,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1322,560.5581,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 510,562.1412,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 579,562.3772,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 891,558.0615,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1981,555.3032,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 547,564.5281,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 928,566.2651,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 266,561.0134,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 979,562.8331,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 686,566.1316,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1089,571.4319,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1616,567.1479,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1792,564.7282,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 361,568.3745,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1271,595.8187,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1083,562.5249,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1068,569.8117,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 905,572.1112,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1266,558.0657,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 106,559.8677,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 142,556.78,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 855,562.2805,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 872,560.1187,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1127,564.0237,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1736,567.0719,0
+product_buyers,SELECT DISTINCT o.customer_id FROM order_items i JOIN orders o ON o.id = i.order_id WHERE i.product_id = 1251,556.9548,0
+monthly_sales,"SELECT substr(order_date, 1, 7) AS m, COUNT(*), SUM(total) FROM orders WHERE status != 'delivered' GROUP BY m ORDER BY m",92.5304,0
+monthly_sales,"SELECT substr(order_date, 1, 7) AS m, COUNT(*), SUM(total) FROM orders WHERE status != 'placed' GROUP BY m ORDER BY m",90.9563,0
+monthly_sales,"SELECT substr(order_date, 1, 7) AS m, COUNT(*), SUM(total) FROM orders WHERE status != 'shipped' GROUP BY m ORDER BY m",92.4695,0
+monthly_sales,"SELECT substr(order_date, 1, 7) AS m, COUNT(*), SUM(total) FROM orders WHERE status != 'returned' GROUP BY m ORDER BY m",90.8027,0
+monthly_sales,"SELECT substr(order_date, 1, 7) AS m, COUNT(*), SUM(total) FROM orders WHERE status != 'cancelled' GROUP BY m ORDER BY m",92.0694,0
+top_customers,"SELECT customer_id, SUM(total) s FROM orders GROUP BY customer_id ORDER BY s DESC LIMIT 50",226.5677,0
+top_customers,"SELECT customer_id, SUM(total) s FROM orders GROUP BY customer_id ORDER BY s DESC LIMIT 5",227.7242,0
+top_customers,"SELECT customer_id, SUM(total) s FROM orders GROUP BY customer_id ORDER BY s DESC LIMIT 10",225.8958,0
+year_function,"SELECT COUNT(*) FROM orders WHERE strftime('%Y', order_date) = '2024'",45.6972,0
+year_function,"SELECT COUNT(*) FROM orders WHERE strftime('%Y', order_date) = '2023'",45.0852,0
+year_function,"SELECT COUNT(*) FROM orders WHERE strftime('%Y', order_date) = '2022'",42.9649,0
+year_function,"SELECT COUNT(*) FROM orders WHERE strftime('%Y', order_date) = '2025'",45.555,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-11-08' GROUP BY c.city",277.0904,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-10-13' GROUP BY c.city",279.435,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-07-06' GROUP BY c.city",265.603,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-02-21' GROUP BY c.city",256.7226,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-09-15' GROUP BY c.city",262.8443,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-07-14' GROUP BY c.city",251.5265,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-06-24' GROUP BY c.city",278.1168,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-06-24' GROUP BY c.city",230.1488,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-05-17' GROUP BY c.city",231.1908,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-03-08' GROUP BY c.city",269.9212,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-10-01' GROUP BY c.city",260.159,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-12-28' GROUP BY c.city",219.9192,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-10-25' GROUP BY c.city",272.9094,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-08-16' GROUP BY c.city",228.0612,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-09-17' GROUP BY c.city",227.1027,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-10-07' GROUP BY c.city",225.5265,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-07-02' GROUP BY c.city",230.0614,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-01-07' GROUP BY c.city",273.1604,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-03-13' GROUP BY c.city",281.2619,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-02-04' GROUP BY c.city",282.6249,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-05-18' GROUP BY c.city",264.4302,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-07-14' GROUP BY c.city",263.4828,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-03-07' GROUP BY c.city",269.9931,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-08-11' GROUP BY c.city",228.8045,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-09-01' GROUP BY c.city",227.4329,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-09-01' GROUP BY c.city",247.3921,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-06-18' GROUP BY c.city",250.6375,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-04-04' GROUP BY c.city",235.0741,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-04-03' GROUP BY c.city",252.5929,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-07-08' GROUP BY c.city",262.9968,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-06-08' GROUP BY c.city",264.1938,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-06-18' GROUP BY c.city",278.1338,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-04-27' GROUP BY c.city",252.4167,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-09-24' GROUP BY c.city",260.8662,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-01-17' GROUP BY c.city",239.4455,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-04-05' GROUP BY c.city",271.8538,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-10-03' GROUP BY c.city",245.1665,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-06-07' GROUP BY c.city",250.7721,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-03-12' GROUP BY c.city",254.1484,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-04-21' GROUP BY c.city",267.5358,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-08-14' GROUP BY c.city",276.8601,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-01-18' GROUP BY c.city",256.5997,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-05-19' GROUP BY c.city",232.452,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-09-07' GROUP BY c.city",245.7858,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-04-10' GROUP BY c.city",235.3751,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-11-03' GROUP BY c.city",242.3395,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-07-25' GROUP BY c.city",278.5755,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-12-12' GROUP BY c.city",221.8248,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-05-24' GROUP BY c.city",266.608,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-10-19' GROUP BY c.city",277.4655,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-01-06' GROUP BY c.city",286.9972,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-06-20' GROUP BY c.city",250.5617,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-04-11' GROUP BY c.city",267.3781,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-02-25' GROUP BY c.city",285.3275,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-10-18' GROUP BY c.city",257.4653,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-07-11' GROUP BY c.city",277.0386,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2024-01-16' GROUP BY c.city",258.5392,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2025-12-15' GROUP BY c.city",222.1183,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2023-08-01' GROUP BY c.city",263.9422,0
+city_revenue,"SELECT c.city, SUM(o.total) FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.order_date >= '2022-03-12' GROUP BY c.city",281.959,0
+in_subquery,SELECT COUNT(*) FROM orders WHERE customer_id IN (SELECT id FROM customers WHERE city = 'Atlanta'),2.8071,0
+in_subquery,SELECT COUNT(*) FROM orders WHERE customer_id IN (SELECT id FROM customers WHERE city = 'Denver'),2.7313,0
+in_subquery,SELECT COUNT(*) FROM orders WHERE customer_id IN (SELECT id FROM customers WHERE city = 'Phoenix'),2.6938,0
+in_subquery,SELECT COUNT(*) FROM orders WHERE customer_id IN (SELECT id FROM customers WHERE city = 'Seattle'),2.5487,0
+in_subquery,SELECT COUNT(*) FROM orders WHERE customer_id IN (SELECT id FROM customers WHERE city = 'Miami'),2.5792,0
+in_subquery,SELECT COUNT(*) FROM orders WHERE customer_id IN (SELECT id FROM customers WHERE city = 'Boston'),2.5837,0
+in_subquery,SELECT COUNT(*) FROM orders WHERE customer_id IN (SELECT id FROM customers WHERE city = 'Chicago'),2.6852,0
+in_subquery,SELECT COUNT(*) FROM orders WHERE customer_id IN (SELECT id FROM customers WHERE city = 'Austin'),2.5785,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2358 GROUP BY o.id",64.1152,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1752 GROUP BY o.id",105.8074,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3472 GROUP BY o.id",23.2534,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3023 GROUP BY o.id",34.2463,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2911 GROUP BY o.id",38.1281,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2906 GROUP BY o.id",38.3749,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1587 GROUP BY o.id",120.0645,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1876 GROUP BY o.id LIMIT 50",0.0784,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2213 GROUP BY o.id LIMIT 50",0.0497,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1541 GROUP BY o.id LIMIT 10",0.0122,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2725 GROUP BY o.id LIMIT 50",0.0596,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1976 GROUP BY o.id",89.0632,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2257 GROUP BY o.id",69.9554,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2089 GROUP BY o.id",80.5672,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1967 GROUP BY o.id LIMIT 50",0.0483,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1500 GROUP BY o.id LIMIT 10",0.0124,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1821 GROUP BY o.id",99.924,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1899 GROUP BY o.id LIMIT 10",0.0136,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3287 GROUP BY o.id LIMIT 50",0.0842,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2701 GROUP BY o.id",45.968,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3038 GROUP BY o.id",33.9006,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2281 GROUP BY o.id",68.2492,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1688 GROUP BY o.id",110.7141,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2837 GROUP BY o.id",40.8473,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3287 GROUP BY o.id LIMIT 100",0.1503,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2241 GROUP BY o.id",70.705,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2120 GROUP BY o.id LIMIT 100",0.0958,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2824 GROUP BY o.id LIMIT 50",0.0651,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2648 GROUP BY o.id",48.4904,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2816 GROUP BY o.id LIMIT 50",0.0653,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1654 GROUP BY o.id",113.4625,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3313 GROUP BY o.id",26.5612,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2989 GROUP BY o.id",35.5207,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2997 GROUP BY o.id",35.2653,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2836 GROUP BY o.id LIMIT 10",0.0168,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2975 GROUP BY o.id LIMIT 10",0.0151,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1977 GROUP BY o.id LIMIT 50",0.0476,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2039 GROUP BY o.id",84.4127,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2828 GROUP BY o.id LIMIT 10",0.0161,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1727 GROUP BY o.id LIMIT 100",0.0901,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3459 GROUP BY o.id LIMIT 10",0.0294,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3296 GROUP BY o.id",27.235,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3246 GROUP BY o.id LIMIT 10",0.0197,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2619 GROUP BY o.id",50.2649,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2138 GROUP BY o.id",77.3252,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1756 GROUP BY o.id LIMIT 100",0.0944,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1770 GROUP BY o.id",104.0897,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3147 GROUP BY o.id LIMIT 50",0.0774,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2288 GROUP BY o.id LIMIT 50",0.0512,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1991 GROUP BY o.id LIMIT 10",0.0128,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3256 GROUP BY o.id",27.8537,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1670 GROUP BY o.id",111.907,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 1524 GROUP BY o.id LIMIT 100",0.084,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2499 GROUP BY o.id LIMIT 10",0.0137,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2363 GROUP BY o.id",60.6201,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2778 GROUP BY o.id",41.8076,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2341 GROUP BY o.id",61.8629,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 2802 GROUP BY o.id",40.5703,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3252 GROUP BY o.id",27.0923,0
+big_orders_items,"SELECT o.id, COUNT(i.id) FROM orders o JOIN order_items i ON i.order_id = o.id WHERE o.total > 3490 GROUP BY o.id",22.358,0
+recent_orders_sorted,SELECT * FROM orders ORDER BY order_date DESC LIMIT 100,14.4501,0
+recent_orders_sorted,SELECT * FROM orders ORDER BY order_date DESC LIMIT 10,13.6053,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Denver' LIMIT 10",0.0607,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Denver'",31.3536,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Chicago' LIMIT 10",0.0625,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Seattle'",31.134,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Boston'",31.9744,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Phoenix'",32.3093,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Atlanta'",32.0872,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Austin' LIMIT 100",1.2795,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Austin'",32.3722,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Chicago' LIMIT 100",1.2821,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Miami' LIMIT 100",1.2818,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Miami'",32.0228,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Denver' LIMIT 50",0.6659,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Boston' LIMIT 100",1.3354,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Chicago'",32.1657,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Miami' LIMIT 50",0.6676,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Atlanta' LIMIT 100",1.2979,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Austin' LIMIT 50",0.633,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Seattle' LIMIT 50",0.684,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Seattle' LIMIT 100",1.2662,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Chicago' LIMIT 50",0.7231,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Phoenix' LIMIT 10",0.0678,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Phoenix' LIMIT 100",1.2698,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Boston' LIMIT 10",0.0584,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Atlanta' LIMIT 10",0.1177,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Miami' LIMIT 10",0.0592,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Denver' LIMIT 100",1.2855,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Austin' LIMIT 10",0.116,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Atlanta' LIMIT 50",0.656,0
+correlated_last_order,"SELECT c.id, (SELECT MAX(order_date) FROM orders o WHERE o.customer_id = c.id) FROM customers c WHERE c.city = 'Seattle' LIMIT 10",0.0682,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-11-11',1.3714,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-10-24',0.7904,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2013-05-12',0.6449,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-10-08',0.6721,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-02-05',0.6484,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-10-03',0.6782,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-04-10',0.6394,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2013-09-05',0.6557,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-02-25',0.656,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-09-20',0.6435,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-10-02',0.7077,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2013-09-20',1.2938,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-07-21',0.6928,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-06-08',0.6952,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-02-24',0.6752,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-07-07',0.6389,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2013-07-16',0.7001,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2013-01-12',0.7002,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-01-25',0.6717,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-06-11',0.6282,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-04-17',0.6902,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-04-09',0.6638,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-09-12',0.6608,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-07-28',0.6675,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-11-17',0.7198,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-03-13',0.6675,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-12-18',0.6599,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-08-23',0.6289,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-01-03',0.6645,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-09-18',0.6721,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-02-04',0.6885,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-08-09',0.7605,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-04-19',0.6613,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-08-26',0.6787,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-09-24',0.7722,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-12-27',0.6857,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-10-01',0.7829,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-04-08',0.7461,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-06-21',0.6757,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-12-19',0.6694,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2013-06-17',0.659,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-12-12',0.7096,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2013-03-09',0.6439,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-09-14',0.6659,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-02-20',0.7778,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2013-07-24',0.6818,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-04-23',0.6928,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-01-02',0.6737,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-12-23',0.6867,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2013-12-23',0.6432,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-10-11',0.6351,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-02-10',0.6832,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2014-04-16',0.672,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-08-09',0.644,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-04-02',0.6815,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2013-04-18',0.657,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-02-21',0.6209,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2012-01-13',0.6879,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-01-09',0.6646,0
+signup_range,SELECT COUNT(*) FROM customers WHERE signup_date >= '2015-04-05',0.6816,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 11862 AND 12862,14.8247,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 14492 AND 15492,14.9957,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 10720 AND 10820,1.5517,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 9002 AND 10002,14.2938,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 12038 AND 12138,1.2662,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 12853 AND 12863,0.0549,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 13117 AND 13217,1.3206,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 3178 AND 4178,13.2861,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 12089 AND 12099,0.0547,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 727 AND 827,1.4316,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 6645 AND 6655,0.0537,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 2856 AND 2956,1.4235,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 4572 AND 5572,15.9032,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 15835 AND 15845,0.0553,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 16998 AND 17998,13.2094,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 8820 AND 8830,0.0533,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 17434 AND 18434,13.5314,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 5509 AND 5609,1.3709,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 5696 AND 6696,13.8152,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 697 AND 1697,13.4339,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 9658 AND 9758,1.4307,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 17906 AND 17916,0.0503,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 12884 AND 13884,13.063,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 680 AND 780,1.3496,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 6493 AND 6593,1.3433,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 14901 AND 14911,0.0619,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 14829 AND 14929,1.3152,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 9700 AND 9800,1.3191,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 16118 AND 17118,12.9581,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 7148 AND 8148,13.3536,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 12189 AND 12199,0.053,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 7458 AND 7468,0.0527,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 2935 AND 3935,14.4369,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 2125 AND 2135,0.0562,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 16564 AND 17564,13.1821,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 14192 AND 14202,0.2797,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 7044 AND 7054,0.1072,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 5882 AND 6882,13.2473,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 5536 AND 5636,1.3028,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 2440 AND 2450,0.072,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 9231 AND 9331,1.2872,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 4914 AND 5014,1.316,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 12073 AND 12083,0.0517,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 1335 AND 1345,0.1056,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 11531 AND 12531,15.3922,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 14764 AND 14864,2.3867,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 17792 AND 18792,14.1678,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 9948 AND 10048,1.3709,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 16789 AND 16799,0.0442,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 17998 AND 18998,13.4109,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 769 AND 869,1.4745,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 108 AND 208,1.4393,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 13236 AND 13246,0.0562,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 5731 AND 5741,0.0475,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 4668 AND 4678,0.0988,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 11928 AND 12028,1.3173,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 2634 AND 3634,13.671,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 3363 AND 3373,0.0593,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 14881 AND 14891,0.0508,0
+customer_id_range,SELECT SUM(total) FROM orders WHERE customer_id BETWEEN 12718 AND 12728,0.0593,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1549,26.2581,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1733,25.2602,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1734,25.6317,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 81,28.165,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 572,27.7678,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 415,25.3389,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1559,26.9131,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1548,26.2643,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 908,28.8772,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1221,28.8223,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1454,31.4172,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1211,31.3207,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 613,28.3927,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1163,28.7561,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1227,28.524,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1516,26.2707,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 88,23.5745,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1415,27.0821,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 501,26.52,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 556,26.1982,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1367,27.5347,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1332,27.7613,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1462,26.8417,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1457,26.8053,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 939,28.7825,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 947,28.7501,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1576,26.2431,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1836,24.2718,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 361,24.9807,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 645,26.8924,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1743,24.94,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1130,29.1753,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 366,25.0404,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1165,28.9153,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 393,25.5803,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1236,28.6712,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 821,28.9092,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 377,25.3495,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 876,29.2475,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1369,27.7719,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1468,27.0879,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 238,25.3654,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1034,30.0691,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1093,29.1149,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1080,29.1514,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 924,28.8931,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 628,26.7713,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1425,27.1718,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 326,24.7977,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1757,24.7306,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1541,26.2032,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 452,25.4898,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 471,25.6902,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1945,23.5763,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1864,23.9212,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1896,24.3441,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 967,28.9175,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1907,23.8104,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 1033,28.9611,0
+items_by_product,SELECT SUM(qty) FROM order_items WHERE product_id = 84,23.4837,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 374,37.9781,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 323,58.6827,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 329,56.7364,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 351,46.9749,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 335,53.8451,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 342,51.1127,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 339,56.0177,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 337,53.2986,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 303,66.2273,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 336,53.652,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 325,58.303,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 388,33.7029,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 368,40.3091,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 346,49.1176,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 365,41.2312,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 354,45.579,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 348,56.8263,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 369,40.8794,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 387,34.8863,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 340,58.3296,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 393,31.0784,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 392,31.3662,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 357,44.3488,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 382,35.4388,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 324,57.6257,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 345,49.244,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 389,32.9626,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 384,34.8735,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 319,58.6524,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 344,49.2085,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 306,64.3373,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 385,35.2015,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 338,57.2915,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 308,63.9205,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 332,54.3737,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 359,43.3482,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 314,60.8932,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 327,56.8792,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 318,64.3176,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 380,39.4425,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 378,39.6598,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 343,54.4595,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 381,38.8299,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 375,41.3576,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 326,57.0845,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 302,65.5939,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 349,48.7622,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 305,64.6191,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 383,35.4115,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 322,58.8528,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 395,29.7531,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 356,43.6918,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 347,47.9121,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 364,40.769,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 333,54.3942,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 386,34.0529,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 328,56.057,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 315,60.6322,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 363,41.4568,0
+expensive_products_sold,SELECT COUNT(*) FROM order_items i JOIN products p ON p.id = i.product_id WHERE p.price > 390,32.0716,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'cancelled' AND order_date >= '2024-11-25',14.0458,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2025-11-24',14.5561,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2024-06-06',15.1648,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'placed' AND order_date >= '2025-08-23',14.8858,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2025-09-22',14.9256,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'placed' AND order_date >= '2023-10-15',15.3192,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'cancelled' AND order_date >= '2022-02-06',13.9462,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2023-03-10',15.3714,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2024-03-25',14.1237,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'cancelled' AND order_date >= '2024-11-12',14.3733,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2022-06-06',15.1202,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2024-12-18',14.9489,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'cancelled' AND order_date >= '2024-01-16',14.2561,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2025-05-24',14.7241,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'placed' AND order_date >= '2023-01-24',15.0645,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2023-10-16',15.3274,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2024-02-08',15.2692,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'placed' AND order_date >= '2023-10-11',15.5641,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'placed' AND order_date >= '2025-07-24',14.7565,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2023-12-17',15.3649,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2022-10-20',13.8798,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2025-09-04',14.7339,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2024-01-28',15.2985,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'cancelled' AND order_date >= '2023-03-03',14.1177,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2022-10-27',15.0795,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2024-11-10',15.0702,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2024-11-01',13.7751,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2023-04-16',13.9655,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'cancelled' AND order_date >= '2025-01-18',13.9628,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2024-10-23',13.6853,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'cancelled' AND order_date >= '2025-02-24',14.0738,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2022-08-21',14.9977,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2023-05-23',13.8872,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2022-01-06',13.6988,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2022-01-11',15.0132,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2022-03-05',14.8269,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2024-03-13',13.8828,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2023-03-19',15.1096,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'cancelled' AND order_date >= '2023-12-24',14.3035,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'placed' AND order_date >= '2022-07-22',15.152,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2022-08-05',13.911,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2025-03-25',13.7942,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'placed' AND order_date >= '2024-07-02',15.1612,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'placed' AND order_date >= '2022-01-26',14.9232,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2024-01-22',13.8962,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2022-10-24',15.2654,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'placed' AND order_date >= '2025-08-20',14.6379,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'cancelled' AND order_date >= '2022-04-22',13.8896,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2022-03-23',14.8445,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2022-08-17',14.8764,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'placed' AND order_date >= '2023-12-09',15.1997,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2023-11-10',15.273,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2024-10-11',14.8719,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2022-07-16',15.088,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'returned' AND order_date >= '2025-09-20',14.7331,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'cancelled' AND order_date >= '2025-05-03',14.0523,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2023-07-07',15.313,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'shipped' AND order_date >= '2025-12-25',13.5744,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2024-08-17',15.2674,0
+status_and_date,SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND order_date >= '2025-07-01',15.0402,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 15790,234.3858,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 17058,235.0551,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 21397,237.0795,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 27260,226.5838,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 33117,226.0883,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 38239,221.3228,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 34828,221.8981,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 27510,224.055,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 19914,225.5398,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 15518,227.9361,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 32599,222.5601,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 22978,228.3309,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 20294,233.7747,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 21396,229.4961,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 35970,223.9806,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 18919,225.3823,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 22465,220.1116,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 24455,221.4571,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 34225,220.5187,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 20902,224.8185,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 15621,226.0843,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 31103,224.333,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 37188,221.3884,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 31899,221.2961,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 23058,225.8933,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 36912,221.5759,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 18649,227.6798,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 32790,219.664,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 16737,225.927,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 31524,220.0127,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 23123,224.4297,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 34520,221.863,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 22685,222.7183,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 20331,222.6794,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 20687,222.3319,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 36088,220.009,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 34263,221.1982,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 36459,224.896,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 25348,221.7306,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 31695,220.2384,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 23422,222.5732,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 15359,224.1567,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 34458,220.0751,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 38433,219.8243,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 38321,219.5567,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 17987,223.9994,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 18923,240.975,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 25115,229.1623,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 22896,233.5253,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 28752,226.3442,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 39629,227.4058,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 31577,228.8201,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 38267,227.3893,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 24724,225.6553,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 19480,220.9606,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 23463,221.861,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 31808,217.9374,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 38483,217.9301,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 30291,219.8375,0
+having_big_spenders,SELECT customer_id FROM orders GROUP BY customer_id HAVING SUM(total) > 38446,218.9142,0
+customers_no_orders,SELECT c.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL AND c.city = 'Miami',3.3137,0
+customers_no_orders,SELECT c.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL AND c.city = 'Phoenix',3.1213,0
+customers_no_orders,SELECT c.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL AND c.city = 'Atlanta',3.0514,0
+customers_no_orders,SELECT c.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL AND c.city = 'Chicago',3.1079,0
+customers_no_orders,SELECT c.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL AND c.city = 'Seattle',3.0073,0
+customers_no_orders,SELECT c.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL AND c.city = 'Boston',3.0816,0
+customers_no_orders,SELECT c.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL AND c.city = 'Austin',3.0768,0
+customers_no_orders,SELECT c.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL AND c.city = 'Denver',3.1604,0
+exists_returned,SELECT COUNT(*) FROM customers c WHERE c.city = 'Miami' AND EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id AND o.status = 'returned'),10.2177,0
+exists_returned,SELECT COUNT(*) FROM customers c WHERE c.city = 'Chicago' AND EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id AND o.status = 'returned'),10.289,0
+exists_returned,SELECT COUNT(*) FROM customers c WHERE c.city = 'Austin' AND EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id AND o.status = 'returned'),10.3523,0
+exists_returned,SELECT COUNT(*) FROM customers c WHERE c.city = 'Phoenix' AND EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id AND o.status = 'returned'),10.457,0
+exists_returned,SELECT COUNT(*) FROM customers c WHERE c.city = 'Seattle' AND EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id AND o.status = 'returned'),10.1597,0
+exists_returned,SELECT COUNT(*) FROM customers c WHERE c.city = 'Boston' AND EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id AND o.status = 'returned'),10.2538,0
+exists_returned,SELECT COUNT(*) FROM customers c WHERE c.city = 'Denver' AND EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id AND o.status = 'returned'),9.9828,0
+exists_returned,SELECT COUNT(*) FROM customers c WHERE c.city = 'Atlanta' AND EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id AND o.status = 'returned'),10.6636,0
+category_avg_price,"SELECT category, AVG(price), COUNT(*) FROM products GROUP BY category",0.6759,0
+top_products,"SELECT product_id, SUM(qty) q FROM order_items GROUP BY product_id ORDER BY q DESC LIMIT 20",253.958,0
+top_products,"SELECT product_id, SUM(qty) q FROM order_items GROUP BY product_id ORDER BY q DESC LIMIT 5",252.5947,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Seattle' LIMIT 10",0.0113,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Denver'",41.347,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Chicago'",40.6219,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Seattle'",40.9898,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Chicago' LIMIT 10",0.0105,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Atlanta'",42.2569,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Boston' LIMIT 50",0.0327,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Austin' LIMIT 100",0.0612,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Boston'",41.963,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Austin'",41.3919,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Miami'",40.7796,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Seattle' LIMIT 50",0.0322,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Phoenix' LIMIT 50",0.0311,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Phoenix'",42.6314,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Miami' LIMIT 10",0.0106,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Miami' LIMIT 100",0.0611,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Chicago' LIMIT 50",0.033,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Seattle' LIMIT 100",0.0624,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Denver' LIMIT 10",0.0097,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Boston' LIMIT 10",0.0091,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Atlanta' LIMIT 50",0.0309,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Miami' LIMIT 50",0.03,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Boston' LIMIT 100",0.065,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Phoenix' LIMIT 10",0.0091,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Denver' LIMIT 100",0.0604,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Denver' LIMIT 50",0.0285,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Atlanta' LIMIT 100",0.0616,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Phoenix' LIMIT 100",0.0587,0
+orders_of_city_customers,"SELECT o.id, o.total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.city = 'Chicago' LIMIT 100",0.0609,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 5627 GROUP BY p.category",0.0346,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 17743 GROUP BY p.category",0.0212,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 10120 GROUP BY p.category",0.0304,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 18190 GROUP BY p.category",0.0264,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 9771 GROUP BY p.category",0.0358,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 15983 GROUP BY p.category",0.037,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 5082 GROUP BY p.category",0.0258,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 38 GROUP BY p.category",0.032,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 4243 GROUP BY p.category",0.0256,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 14974 GROUP BY p.category",0.0284,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 1078 GROUP BY p.category",0.0327,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 7804 GROUP BY p.category",0.0298,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 17966 GROUP BY p.category",0.0232,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 2197 GROUP BY p.category",0.0312,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 1548 GROUP BY p.category",0.0237,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 6986 GROUP BY p.category",0.0343,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 541 GROUP BY p.category",0.0266,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 5698 GROUP BY p.category",0.0458,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 16616 GROUP BY p.category",0.0248,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 16004 GROUP BY p.category",0.0346,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 11407 GROUP BY p.category",0.03,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 12630 GROUP BY p.category",0.0275,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 15652 GROUP BY p.category",0.0281,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 3208 GROUP BY p.category",0.0306,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 15640 GROUP BY p.category",0.0339,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 11629 GROUP BY p.category",0.0284,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 13219 GROUP BY p.category",0.0358,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 11697 GROUP BY p.category",0.0616,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 13829 GROUP BY p.category",0.0219,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 9874 GROUP BY p.category",0.0329,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 3283 GROUP BY p.category",0.0247,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 16830 GROUP BY p.category",0.0183,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 11417 GROUP BY p.category",0.0321,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 14999 GROUP BY p.category",0.0375,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 1812 GROUP BY p.category",0.0311,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 2150 GROUP BY p.category",0.025,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 15482 GROUP BY p.category",0.0292,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 13220 GROUP BY p.category",0.0254,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 6930 GROUP BY p.category",0.0253,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 17497 GROUP BY p.category",0.0388,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 18433 GROUP BY p.category",0.0348,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 11927 GROUP BY p.category",0.0263,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 12880 GROUP BY p.category",0.0189,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 16484 GROUP BY p.category",0.0252,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 9773 GROUP BY p.category",0.0256,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 2783 GROUP BY p.category",0.0319,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 10416 GROUP BY p.category",0.0367,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 16549 GROUP BY p.category",0.0363,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 2735 GROUP BY p.category",0.0223,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 12551 GROUP BY p.category",0.0293,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 7243 GROUP BY p.category",0.022,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 5234 GROUP BY p.category",0.0334,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 18372 GROUP BY p.category",0.0299,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 14147 GROUP BY p.category",0.0307,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 17047 GROUP BY p.category",0.0293,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 15682 GROUP BY p.category",0.0191,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 5410 GROUP BY p.category",0.0325,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 10474 GROUP BY p.category",0.0365,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 15896 GROUP BY p.category",0.0402,0
+three_way_join,"SELECT p.category, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items i ON i.order_id = o.id JOIN products p ON p.id = i.product_id WHERE c.id = 7564 GROUP BY p.category",0.0159,0
